@@ -11,13 +11,13 @@ a:I[5477,["619","static/chunks/619-ba102abea3e3d0e4.js","228","static/chunks/228
 :HL["/_next/static/media/3703c28dcda155b1-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/e4af272ccee01ff0-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/css/6fa67c11b113b6d5.css","style"]
-2:T759,{"@context":"https://schema.org","@type":"Person","name":"Md Rasheduzzaman","alternateName":"Rashed Zaman","url":"https://jmrashed.github.io","email":"jmrashed@gmail.com","image":"https://jmrashed.github.io/images/profile.jpg","jobTitle":"Tech Lead | SaaS & AI Products","description":"Md Rasheduzzaman — Tech Lead from Dhaka, Bangladesh. 10+ years building SaaS and AI products and leading engineering teams of up to 36 engineers, using Node.js, React, Laravel, PHP and cloud platforms.","address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Stamford University Bangladesh","url":"https://www.stamforduniversity.edu.bd"},"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"B.Sc. Computer Science & Engineering","credentialCategory":"degree","recognizedBy":{"@type":"CollegeOrUniversity","name":"Stamford University Bangladesh"}},{"@type":"EducationalOccupationalCredential","name":"Project Management Specialization","credentialCategory":"certificate","recognizedBy":{"@type":"CollegeOrUniversity","name":"Rice University (Coursera)"}}],"knowsAbout":["PHP","Laravel","Node.js","React","Next.js","TypeScript","Python","Docker","AWS","PostgreSQL","MySQL","System Architecture","Team Leadership","SaaS Development","CI/CD","Agile","Scrum","AI/ML Integration"],"sameAs":["https://www.linkedin.com/in/jmrashed/","https://github.com/jmrashed","https://x.com/jmrashed","https://medium.com/@jmrashed","https://leetcode.com/u/jmrashed/","https://www.hackerrank.com/profile/jmrashed","https://packagist.org/packages/jmrashed/zkteco"],"worksFor":{"@type":"Organization","name":"SDT Ltd"},"seeks":{"@type":"JobPosting","title":"Tech Lead / Engineering Manager / Senior Software Engineer","jobLocationType":"TELECOMMUTE","applicantLocationRequirements":{"@type":"Country","name":"Worldwide"}}}0:{"P":null,"b":"Xx_logWdNyZuYOYk2q1KR","p":"","c":["","blogs",""],"i":false,"f":[[["",{"children":["blogs",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6fa67c11b113b6d5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_d8ebd1 __variable_dfa83f","children":[["$","head",null,{"children":["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"__className_d8ebd1 antialiased","children":["$","$L3",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","main",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"min-h-screen flex items-center justify-center pt-16","children":["$","div",null,{"className":"text-center px-4","children":[["$","div",null,{"className":"text-8xl font-bold gradient-text mb-4","children":"404"}],["$","h2",null,{"className":"text-2xl font-bold text-white mb-4","children":"Page Not Found"}],["$","p",null,{"className":"text-gray-400 mb-8 max-w-md mx-auto","children":"The page you're looking for doesn't exist or has been moved."}],["$","div",null,{"className":"flex gap-4 justify-center","children":[["$","$L9",null,{"href":"/","className":"inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-blue-600 to-purple-600 rounded-full font-semibold hover:scale-105 transition-all","children":[["$","$La",null,{"ref":"$undefined","iconNode":[["path",{"d":"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8","key":"5wwlr5"}],["path",{"d":"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z","key":"r6nss1"}]],"className":"lucide-house w-4 h-4"}]," Go Home"]}],"$Lb"]}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$Lc"]}]}]]}]]}],{"children":["blogs","$Ld",{"children":["__PAGE__","$Le",{},null,false]},null,false]},null,false],"$Lf",false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+2:T759,{"@context":"https://schema.org","@type":"Person","name":"Md Rasheduzzaman","alternateName":"Rashed Zaman","url":"https://jmrashed.github.io","email":"jmrashed@gmail.com","image":"https://jmrashed.github.io/images/profile.jpg","jobTitle":"Tech Lead | SaaS & AI Products","description":"Md Rasheduzzaman — Tech Lead from Dhaka, Bangladesh. 10+ years building SaaS and AI products and leading engineering teams of up to 36 engineers, using Node.js, React, Laravel, PHP and cloud platforms.","address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Stamford University Bangladesh","url":"https://www.stamforduniversity.edu.bd"},"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"B.Sc. Computer Science & Engineering","credentialCategory":"degree","recognizedBy":{"@type":"CollegeOrUniversity","name":"Stamford University Bangladesh"}},{"@type":"EducationalOccupationalCredential","name":"Project Management Specialization","credentialCategory":"certificate","recognizedBy":{"@type":"CollegeOrUniversity","name":"Rice University (Coursera)"}}],"knowsAbout":["PHP","Laravel","Node.js","React","Next.js","TypeScript","Python","Docker","AWS","PostgreSQL","MySQL","System Architecture","Team Leadership","SaaS Development","CI/CD","Agile","Scrum","AI/ML Integration"],"sameAs":["https://www.linkedin.com/in/jmrashed/","https://github.com/jmrashed","https://x.com/jmrashed","https://medium.com/@jmrashed","https://leetcode.com/u/jmrashed/","https://www.hackerrank.com/profile/jmrashed","https://packagist.org/packages/jmrashed/zkteco"],"worksFor":{"@type":"Organization","name":"SDT Ltd"},"seeks":{"@type":"JobPosting","title":"Tech Lead / Engineering Manager / Senior Software Engineer","jobLocationType":"TELECOMMUTE","applicantLocationRequirements":{"@type":"Country","name":"Worldwide"}}}0:{"P":null,"b":"sQKIFcudyV9s5nzPCiI1a","p":"","c":["","blogs",""],"i":false,"f":[[["",{"children":["blogs",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6fa67c11b113b6d5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_d8ebd1 __variable_dfa83f","children":[["$","head",null,{"children":["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"__className_d8ebd1 antialiased","children":["$","$L3",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","main",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"min-h-screen flex items-center justify-center pt-16","children":["$","div",null,{"className":"text-center px-4","children":[["$","div",null,{"className":"text-8xl font-bold gradient-text mb-4","children":"404"}],["$","h2",null,{"className":"text-2xl font-bold text-white mb-4","children":"Page Not Found"}],["$","p",null,{"className":"text-gray-400 mb-8 max-w-md mx-auto","children":"The page you're looking for doesn't exist or has been moved."}],["$","div",null,{"className":"flex gap-4 justify-center","children":[["$","$L9",null,{"href":"/","className":"inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-blue-600 to-purple-600 rounded-full font-semibold hover:scale-105 transition-all","children":[["$","$La",null,{"ref":"$undefined","iconNode":[["path",{"d":"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8","key":"5wwlr5"}],["path",{"d":"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z","key":"r6nss1"}]],"className":"lucide-house w-4 h-4"}]," Go Home"]}],"$Lb"]}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$Lc"]}]}]]}]]}],{"children":["blogs","$Ld",{"children":["__PAGE__","$Le",{},null,false]},null,false]},null,false],"$Lf",false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
 11:I[6061,["619","static/chunks/619-ba102abea3e3d0e4.js","345","static/chunks/app/not-found-f13054d634edd652.js"],"default"]
 1a:I[5950,["619","static/chunks/619-ba102abea3e3d0e4.js","228","static/chunks/228-2b887a5054935d13.js","156","static/chunks/app/blogs/page-ae5b6becd7f38033.js"],"default"]
 1b:I[4057,["619","static/chunks/619-ba102abea3e3d0e4.js","228","static/chunks/228-2b887a5054935d13.js","156","static/chunks/app/blogs/page-ae5b6becd7f38033.js"],"default"]
-28:I[4431,[],"ViewportBoundary"]
-2a:I[4431,[],"MetadataBoundary"]
-2b:"$Sreact.suspense"
+29:I[4431,[],"ViewportBoundary"]
+2b:I[4431,[],"MetadataBoundary"]
+2c:"$Sreact.suspense"
 b:["$","$L11",null,{}]
 c:["$","footer",null,{"className":"relative pt-16 pb-8 border-t border-black/[0.06] dark:border-white/[0.06]","children":[["$","div",null,{"className":"absolute top-0 left-1/2 -translate-x-1/2 w-48 h-px","style":{"background":"linear-gradient(90deg, transparent, #6366f1, #f59e0b, transparent)"}}],["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8","children":["$","div",null,{"className":"flex flex-col items-center text-center","children":[["$","div",null,{"className":"flex items-center gap-2 mb-4","children":[["$","span",null,{"className":"w-9 h-9 rounded-xl flex items-center justify-center text-sm font-bold text-white","style":{"background":"linear-gradient(135deg, #6366f1, #f59e0b)"},"children":"RZ"}],["$","span",null,{"className":"text-xl font-bold gradient-text","children":"Md Rasheduzzaman"}]]}],["$","p",null,{"className":"text-gray-500 dark:text-gray-500 text-sm max-w-md mb-8 leading-relaxed","children":"Tech Lead passionate about creating innovative solutions and leading high-performing teams. Let's build something amazing together."}],["$","div",null,{"className":"flex flex-wrap justify-center gap-6 mb-8","children":[["$","$L9","/#about",{"href":"/#about","className":"text-sm text-gray-500 hover:text-gray-900 dark:hover:text-white transition-colors","children":"About"}],["$","$L9","/projects",{"href":"/projects","className":"text-sm text-gray-500 hover:text-gray-900 dark:hover:text-white transition-colors","children":"Projects"}],["$","$L9","/blogs",{"href":"/blogs","className":"text-sm text-gray-500 hover:text-gray-900 dark:hover:text-white transition-colors","children":"Blogs"}],["$","$L9","/#contact",{"href":"/#contact","className":"text-sm text-gray-500 hover:text-gray-900 dark:hover:text-white transition-colors","children":"Contact"}]]}],["$","div",null,{"className":"flex flex-wrap justify-center gap-2.5 mb-10","children":[["$","$L9","Behance",{"href":"https://www.behance.net/jmrashed","target":"_blank","rel":"noopener noreferrer","aria-label":"Behance","title":"Showcase of my design and creative projects.","className":"w-10 h-10 inline-flex items-center justify-center rounded-xl text-xs font-bold text-gray-500 hover:text-gray-900 dark:hover:text-white transition-all duration-200 hover:-translate-y-1 bg-black/[0.04] dark:bg-white/[0.04] border border-black/[0.07] dark:border-white/[0.07]","children":"Be"}],["$","$L9","LinkedIn",{"href":"https://www.linkedin.com/in/jmrashed/","target":"_blank","rel":"noopener noreferrer","aria-label":"LinkedIn","title":"Professional profile and career networking.","className":"w-10 h-10 inline-flex items-center justify-center rounded-xl text-xs font-bold text-gray-500 hover:text-gray-900 dark:hover:text-white transition-all duration-200 hover:-translate-y-1 bg-black/[0.04] dark:bg-white/[0.04] border border-black/[0.07] dark:border-white/[0.07]","children":"in"}],["$","$L9","X (Twitter)",{"href":"https://x.com/_jmrashed","target":"_blank","rel":"noopener noreferrer","aria-label":"X (Twitter)","title":"Follow me for updates and thoughts.","className":"w-10 h-10 inline-flex items-center justify-center rounded-xl text-xs font-bold text-gray-500 hover:text-gray-900 dark:hover:text-white transition-all duration-200 hover:-translate-y-1 bg-black/[0.04] dark:bg-white/[0.04] border border-black/[0.07] dark:border-white/[0.07]","children":"X"}],["$","$L9","GitHub",{"href":"https://github.com/jmrashed","target":"_blank","rel":"noopener noreferrer","aria-label":"GitHub","title":"Explore my open-source projects and repositories.","className":"w-10 h-10 inline-flex items-center justify-center rounded-xl text-xs font-bold text-gray-500 hover:text-gray-900 dark:hover:text-white transition-all duration-200 hover:-translate-y-1 bg-black/[0.04] dark:bg-white/[0.04] border border-black/[0.07] dark:border-white/[0.07]","children":"GH"}],"$L12","$L13","$L14","$L15","$L16","$L17"]}],"$L18","$L19"]}]}]]}]
 d:["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
@@ -1643,10 +1643,322 @@ return status, true, tx.Commit()</code></pre>
 <li class="blog-li">RabbitMQ, consumer prefetch: <a href="https://www.rabbitmq.com/docs/consumer-prefetch" target="_blank" rel="noopener">rabbitmq.com/docs/consumer-prefetch</a></li>
 <li class="blog-li">MySQL 8.4 manual, INSERT ... ON DUPLICATE KEY UPDATE: <a href="https://dev.mysql.com/doc/refman/8.4/en/insert-on-duplicate.html" target="_blank" rel="noopener">dev.mysql.com</a></li>
 <li class="blog-li">MySQL 8.4 manual, locking reads: <a href="https://dev.mysql.com/doc/refman/8.4/en/innodb-locking-reads.html" target="_blank" rel="noopener">dev.mysql.com</a></li>
-</ol>e:["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen pt-32 pb-20","children":["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8","children":[["$","$L1a",null,{"title":"Blog","subtitle":"Articles and insights on technology, software development, and engineering leadership"}],["$","$L1b",null,{"blogs":[{"id":"c3d4e5f6-0003-4c9d-0e1f-2a3b4c5d6e7f","product_id":2,"title":"Designing a Multi-Tenant SaaS Architecture in Laravel: Lessons from Production","slug":"multi-tenant-saas-laravel-production-lessons","excerpt":"The three multi-tenancy strategies I evaluated for a B2B job marketplace, why we chose database-per-tenant over shared schema, and the operational trade-offs we live with today.","content":"$1c","featured_image":"multi-tenant-laravel.jpg","meta_title":"Multi-Tenant SaaS Architecture in Laravel: Production Lessons","meta_description":"Why we chose database-per-tenant over shared schema for a B2B job marketplace, and the operational trade-offs we live with in production.","meta_keywords":"Laravel, multi-tenant, SaaS, architecture, PHP, database design","tags":["Laravel","SaaS","Architecture","Multi-tenancy","PHP"],"category":"System Architecture","status":"published","published_at":"2025-05-20T10:00:00Z","created_at":"2025-05-18T09:00:00Z","updated_at":"2025-05-20T10:00:00Z"},{"id":"f6a7b8c9-0006-4f2a-3b4c-5d6e7f8g9h0i","product_id":3,"title":"Shipping an AI Content Platform on Someone Else's Rate Limits","slug":"ai-content-platform-openai-rate-limits","excerpt":"Building SocialPro AI meant treating OpenAI's rate limits and cost as a first-class architecture constraint, not an afterthought — here's the queueing and caching design that made it work.","content":"$1d","featured_image":"socialpro-ai-rate-limits.jpg","meta_title":"Building an AI Content Platform Within OpenAI's Rate Limits","meta_description":"How SocialPro AI handles OpenAI rate limits and cost with a queued, cached, token-bucket-throttled generation pipeline.","meta_keywords":"OpenAI, rate limiting, AI, Node.js, Redis, NLP, content generation","tags":["AI/ML","OpenAI","Node.js","Redis","Architecture"],"category":"AI Engineering","status":"published","published_at":"2025-08-10T10:00:00Z","created_at":"2025-08-07T09:00:00Z","updated_at":"2025-08-10T10:00:00Z"},{"id":"a1b2c3d4-0004-4a7b-8c9d-0e1f2a3b4c5e","product_id":4,"title":"How I Scaled a PHP Monolith to Handle 1,000 Concurrent Users Without Rewriting It","slug":"scaling-php-monolith-1000-concurrent-users","excerpt":"A practical walkthrough of the caching, query optimization, and horizontal scaling techniques I used to 10x throughput on a legacy CodeIgniter ERP — without a full rewrite.","content":"$1e","featured_image":"scaling-php-monolith.jpg","meta_title":"Scaling a PHP Monolith to 1,000 Concurrent Users","meta_description":"How I used Redis caching, query optimization, and connection pooling to 10x throughput on a legacy PHP ERP without a full rewrite.","meta_keywords":"PHP, performance, scaling, Redis, MySQL, CodeIgniter, optimization","tags":["PHP","Performance","Scaling","Redis","MySQL"],"category":"Backend Engineering","status":"published","published_at":"2024-06-15T10:00:00Z","created_at":"2024-06-12T09:00:00Z","updated_at":"2024-06-15T10:00:00Z"},{"id":"e5f6a7b8-0005-4e1f-2a3b-4c5d6e7f8g9h","product_id":5,"title":"Building a Real-Time Facial Recognition Attendance System: The Hard Parts","slug":"facial-recognition-attendance-system-hard-parts","excerpt":"The technical challenges nobody talks about when building a production facial recognition system — anti-spoofing, low-light accuracy, and GDPR-compliant biometric storage.","content":"$1f","featured_image":"facial-recognition-hard-parts.jpg","meta_title":"Building a Production Facial Recognition Attendance System","meta_description":"The hard technical problems in building a real facial recognition attendance system: anti-spoofing, low-light accuracy, and GDPR-compliant biometric storage.","meta_keywords":"facial recognition, TensorFlow, OpenCV, GDPR, biometrics, Node.js, AI","tags":["AI/ML","TensorFlow","Node.js","GDPR","Biometrics"],"category":"AI Engineering","status":"published","published_at":"2024-02-20T10:00:00Z","created_at":"2024-02-17T09:00:00Z","updated_at":"2024-02-20T10:00:00Z"},{"id":"b8c9d0e1-0007-4b3c-4d5e-6f7g8h9i0j1k","product_id":6,"title":"Moving a Multi-Vendor Storefront to Next.js Without Pausing Vendor Onboarding","slug":"multi-vendor-storefront-nextjs-migration","excerpt":"How we migrated a 500-vendor marketplace's storefront to Next.js SSR/ISR for speed and SEO, while leaving the Laravel admin and vendor portal untouched — and without a rewrite freeze.","content":"$20","featured_image":"bangla-bazar-nextjs-migration.jpg","meta_title":"Migrating a Multi-Vendor Storefront to Next.js Without Downtime","meta_description":"How we split a growing multi-vendor marketplace into a Next.js storefront and an untouched Laravel admin/vendor portal, scaling to 500+ vendors.","meta_keywords":"Next.js, e-commerce, marketplace, MongoDB, Laravel, SSR, ISR, migration","tags":["Next.js","E-commerce","Marketplace","MongoDB","Migration"],"category":"System Architecture","status":"published","published_at":"2024-09-05T10:00:00Z","created_at":"2024-09-02T09:00:00Z","updated_at":"2024-09-05T10:00:00Z"},{"id":"b2c3d4e5-0002-4b8c-9d0e-1f2a3b4c5d6e","product_id":7,"title":"CI/CD for a 36-Person Team: What Actually Worked (and What Didn't)","slug":"cicd-36-person-team-lessons-learned","excerpt":"After rolling out CI/CD pipelines across a 36-developer team building our flagship HRM platform, here's what reduced deployment time by more than 80% — and the approach that made things worse before they got better.","content":"$21","featured_image":"cicd-team-lessons.jpg","meta_title":"CI/CD for a 36-Person Dev Team: Lessons Learned","meta_description":"What actually worked when rolling out CI/CD pipelines to a 36-developer team building a microservices HRM platform.","meta_keywords":"CI/CD, GitHub Actions, Docker, DevOps, team leadership, deployment, microservices","tags":["CI/CD","DevOps","GitHub Actions","Team Leadership","Microservices"],"category":"DevOps","status":"published","published_at":"2023-11-10T10:00:00Z","created_at":"2023-11-08T09:00:00Z","updated_at":"2023-11-10T10:00:00Z"},{"id":"c9d0e1f2-0008-4c4d-5e6f-7g8h9i0j1k2l","product_id":8,"title":"Combining ISR and Real-Time Personalization Without the Performance Tax","slug":"isr-real-time-personalization-redis","excerpt":"ISR wants your pages mostly static. Personalization wants them computed per request. Here's the split architecture I used to get both on a news feed project without paying for either compromise.","content":"$22","featured_image":"newshub-isr-personalization.jpg","meta_title":"Combining ISR and Real-Time Personalization with Redis","meta_description":"How I combined Next.js ISR with a Redis-backed personalization layer to get static-content performance and personalized ranking together.","meta_keywords":"Next.js, ISR, personalization, Redis, PostgreSQL, performance","tags":["Next.js","Redis","Performance","Architecture"],"category":"System Architecture","status":"published","published_at":"2024-12-01T10:00:00Z","created_at":"2024-11-28T09:00:00Z","updated_at":"2024-12-01T10:00:00Z"},{"id":"d0e1f2a3-0009-4d5e-6f7g-8h9i0j1k2l3m","product_id":9,"title":"Adding Live Classes and Paid Courses to an LMS Without Breaking the Grading Engine","slug":"lms-live-classes-paid-courses-grpc","excerpt":"The business wanted paid premium courses and live virtual classrooms bolted onto an LMS already serving 5,000+ students. Here's how we did it without touching the existing grading engine at all.","content":"$23","featured_image":"lms-live-classes-grpc.jpg","meta_title":"Adding Live Classes and Paid Courses to an LMS with gRPC","meta_description":"How we added Stripe/PayPal payments and gRPC-based live classrooms to an LMS serving 5,000+ students without touching the grading engine.","meta_keywords":"Laravel, gRPC, Stripe, PayPal, LMS, live streaming, architecture","tags":["Laravel","gRPC","Payments","Architecture","EdTech"],"category":"System Architecture","status":"published","published_at":"2025-01-18T10:00:00Z","created_at":"2025-01-15T09:00:00Z","updated_at":"2025-01-18T10:00:00Z"},{"id":"c3d4e5f6-0010-4c9d-0e1f-2a3b4c5d6e7f","product_id":10,"title":"Talking to Biometric Attendance Devices over UDP from PHP: Inside the jmrashed/zkteco Package","slug":"zkteco-udp-attendance-devices-php-laravel","excerpt":"How an open-source PHP package speaks a binary UDP protocol to fingerprint, face and RFID attendance devices: packet anatomy, the session handshake, chunked data transfer, an unusual time format, and the bugs real devices exposed.","content":"$24","featured_image":"zkteco-udp-protocol.jpg","meta_title":"Talking to Attendance Devices over UDP from PHP (zkteco)","meta_description":"A source-level walkthrough of the jmrashed/zkteco PHP package: UDP packet format, session handshake, chunked data transfer, time encoding and lessons from real devices.","meta_keywords":"PHP, Laravel, UDP, ZKTeco, biometric attendance, protocol, open source, sockets","tags":["PHP","Laravel","UDP","Protocols","Open Source"],"category":"Backend Engineering","status":"published","published_at":"2026-11-22T10:00:00Z","created_at":"2026-11-22T09:00:00Z","updated_at":"2026-11-22T10:00:00Z"},{"id":"c3d4e5f6-0011-4c9d-0e1f-2a3b4c5d6e7f","product_id":11,"title":"Four Languages, One SMS Sandbox: Design Decisions and Trade-offs in SMSPit","slug":"smspit-polyglot-microservices-sms-sandbox-design","excerpt":"A source-level look at SMSPit, a self-hosted SMS sandbox built from a Go gateway, Laravel auth, NestJS capture service and a Redis worker: what worked, what runs ahead of the need, and what the project admits is unfinished.","content":"$25","featured_image":"smspit-architecture.jpg","meta_title":"SMSPit: Design Decisions in a Polyglot Microservice Sandbox","meta_description":"Gateway, API keys, graceful degradation, provider emulation, a shared database and an honest list of gaps: design lessons from the SMSPit SMS sandbox source code.","meta_keywords":"microservices, Go, Laravel, NestJS, API gateway, Redis Streams, SMS testing, architecture","tags":["Microservices","Go","NestJS","Laravel","Architecture"],"category":"System Architecture","status":"published","published_at":"2026-11-24T10:00:00Z","created_at":"2026-11-24T09:00:00Z","updated_at":"2026-11-24T10:00:00Z"},{"id":"c3d4e5f6-0012-4c9d-0e1f-2a3b4c5d6e7f","product_id":12,"title":"An Order Saga in Four Languages: Choreography with RabbitMQ and MySQL","slug":"order-saga-choreography-rabbitmq-mysql-polyglot","excerpt":"A source-level walkthrough of an order pipeline built in Node.js, Python, Go and PHP: choreography over RabbitMQ, idempotent consumers, a stock transaction, one compensating refund, and the lost-event gap that idempotency does not close.","content":"$26","featured_image":"order-saga-flow.svg","meta_title":"Order Saga with RabbitMQ and MySQL in Four Languages","meta_description":"How a choreography saga works in real code: RabbitMQ queues, idempotent consumers, SELECT FOR UPDATE, compensation, and the missing transactional outbox.","meta_keywords":"saga pattern, choreography, RabbitMQ, MySQL, microservices, idempotency, transactional outbox, Node.js, Python, Go, PHP","tags":["Microservices","Saga Pattern","RabbitMQ","MySQL","Architecture"],"category":"System Architecture","status":"published","published_at":"2026-11-26T10:00:00Z","created_at":"2026-11-26T09:00:00Z","updated_at":"2026-11-26T10:00:00Z"}]}]]}]}],null,"$L27"]}]
-f:["$","$1","h",{"children":[null,[["$","$L28",null,{"children":"$L29"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L2a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2b",null,{"fallback":null,"children":"$L2c"}]}]}]]}]
-2d:I[4431,[],"OutletBoundary"]
-2f:I[5278,[],"AsyncMetadataOutlet"]
+</ol>27:T583d,<p class="blog-p">This is the documentation for <a href="https://github.com/jmrashed/zkteco" target="_blank" rel="noopener">jmrashed/zkteco</a>, my open-source PHP package for ZKTeco attendance devices. It works in plain PHP and in Laravel, and talks to the device over UDP. This guide covers version 2.1.1: installation, every main group of methods, what they return, a Laravel sync example, and the limits you should know before production.</p>
+
+<blockquote class="blog-blockquote">This guide was written by reading the package source. Behaviour depends on your device model and firmware, so test on your own device. For how the protocol works inside, see <a href="/blogs/zkteco-udp-attendance-devices-php-laravel/">Talking to Biometric Attendance Devices over UDP from PHP</a>.</blockquote>
+
+<h2 class="blog-h2">Contents</h2>
+<ol class="blog-ol">
+<li class="blog-li">Requirements and installation</li>
+<li class="blog-li">Quick start</li>
+<li class="blog-li">How return values work</li>
+<li class="blog-li">Device information and control</li>
+<li class="blog-li">Users, cards, roles and groups</li>
+<li class="blog-li">Attendance logs</li>
+<li class="blog-li">Fingerprint and face templates</li>
+<li class="blog-li">LCD, doors, time and real-time events</li>
+<li class="blog-li">Laravel example: syncing attendance</li>
+<li class="blog-li">Troubleshooting, security and known limitations</li>
+</ol>
+
+<h2 class="blog-h2">1. Requirements and Installation</h2>
+<ul class="blog-ul">
+<li class="blog-li">PHP 8.1 or later. The tests run on PHP 8.1 to 8.5 on Linux.</li>
+<li class="blog-li">The PHP <code class="blog-code-inline">sockets</code> extension.</li>
+<li class="blog-li">Laravel 11, 12 or 13 if you use Laravel. The core library does not depend on Laravel.</li>
+<li class="blog-li">A network route from your server to the device over UDP, port 4370 by default.</li>
+</ul>
+<pre class="blog-pre"><code class="blog-code-block">composer require jmrashed/zkteco</code></pre>
+<p class="blog-p">If sockets are disabled, add <code class="blog-code-inline">extension=sockets</code> to <code class="blog-code-inline">php.ini</code>, restart PHP, and check with <code class="blog-code-inline">php -m</code>. The command line and the web server can use different <code class="blog-code-inline">php.ini</code> files, so check both.</p>
+<p class="blog-p">A cloud server cannot reach a private address such as <code class="blog-code-inline">192.168.1.201</code> by itself. Run the code inside the same network, or connect the two networks with a VPN.</p>
+
+<h2 class="blog-h2">2. Quick Start</h2>
+<pre class="blog-pre"><code class="blog-code-block">use Jmrashed\Zkteco\Lib\ZKTeco;
+
+$zk = new ZKTeco('192.168.1.201');        // port 4370
+// $zk = new ZKTeco('192.168.1.201', 8080); // custom port
+
+if (! $zk->connect()) {
+    throw new RuntimeException('Cannot connect to the device');
+}
+
+try {
+    $zk->disableDevice();                  // pause the device while reading
+    $logs = $zk->getAttendance();
+} finally {
+    $zk->enableDevice();                   // always re-enable it
+    $zk->disconnect();
+}</code></pre>
+<p class="blog-p">The <code class="blog-code-inline">finally</code> block matters. If your code fails after <code class="blog-code-inline">disableDevice()</code>, you still want the device enabled again. There is no separate facade to register: create the <code class="blog-code-inline">ZKTeco</code> class directly.</p>
+
+<h2 class="blog-h2">3. How Return Values Work</h2>
+<ul class="blog-ul">
+<li class="blog-li"><strong class="blog-strong">Simple commands</strong> such as enable, restart or set user return the raw reply payload as a string, or <code class="blog-code-inline">false</code>. The payload can be an empty string, so compare with <code class="blog-code-inline">!== false</code> instead of using a plain <code class="blog-code-inline">if</code>.</li>
+<li class="blog-li">A value other than <code class="blog-code-inline">false</code> means a reply arrived for your session. These commands do not check the reply code, so verify important writes by reading the data back.</li>
+<li class="blog-li"><strong class="blog-strong">List methods</strong> such as <code class="blog-code-inline">getUser()</code> and <code class="blog-code-inline">getAttendance()</code> return an array. An empty array can mean "no data" or "the request failed".</li>
+<li class="blog-li">The socket receive timeout is about 60 seconds, so an unreachable device can make a request wait. Use a queued job for web applications.</li>
+</ul>
+<pre class="blog-pre"><code class="blog-code-block">if ($zk->setTime(date('Y-m-d H:i:s')) !== false) {
+    echo $zk->getTime();   // read back to confirm
+}</code></pre>
+
+<h2 class="blog-h2">4. Device Information and Control</h2>
+<table class="blog-table">
+<thead class="blog-thead"><tr class="blog-tr"><th class="blog-th">Method</th><th class="blog-th">Purpose</th></tr></thead>
+<tbody class="blog-tbody">
+<tr class="blog-tr"><td class="blog-td">connect(), disconnect()</td><td class="blog-td">Open and close the session</td></tr>
+<tr class="blog-tr"><td class="blog-td">version(), osVersion(), platform(), fmVersion()</td><td class="blog-td">Version and platform information</td></tr>
+<tr class="blog-tr"><td class="blog-td">serialNumber(), deviceName(), workCode()</td><td class="blog-td">Serial number, name and work code</td></tr>
+<tr class="blog-tr"><td class="blog-td">ssr(), pinWidth(), faceFunctionOn()</td><td class="blog-td">Device settings</td></tr>
+<tr class="blog-tr"><td class="blog-td">enableDevice(), disableDevice()</td><td class="blog-td">Resume or pause normal use</td></tr>
+<tr class="blog-tr"><td class="blog-td">restart(), shutdown(), sleep(), resume()</td><td class="blog-td">Power control</td></tr>
+<tr class="blog-tr"><td class="blog-td">testVoice()</td><td class="blog-td">Play a test voice message</td></tr>
+</tbody>
+</table>
+<p class="blog-p">Information methods return the device reply as it arrives. It may contain a key name or null bytes, so clean the value before you store or show it. Be careful with <code class="blog-code-inline">shutdown()</code>: you may need physical access to switch the device on again.</p>
+
+<h2 class="blog-h2">5. Users, Cards, Roles and Groups</h2>
+<h3 class="blog-h3">Read users</h3>
+<p class="blog-p"><code class="blog-code-inline">getUser()</code> returns an array keyed by <code class="blog-code-inline">userid</code>:</p>
+<pre class="blog-pre"><code class="blog-code-block">[
+    '108' => [
+        'uid'      => 33,            // device record number
+        'userid'   => '108',         // your ID, such as an employee number
+        'name'     => 'John Doe',
+        'role'     => 0,             // 0 = user, 14 = admin
+        'password' => '',
+        'cardno'   => '0001016618',  // 10 characters, zero padded
+    ],
+]</code></pre>
+<p class="blog-p">The result includes device passwords. Do not log it or send it to a browser.</p>
+
+<h3 class="blog-h3">Create, update and remove</h3>
+<pre class="blog-pre"><code class="blog-code-block">use Jmrashed\Zkteco\Lib\Helper\Util;
+
+// setUser($uid, $userid, $name, $password, $role, $cardno)
+$zk->setUser(33, '108', 'John Doe', '', Util::LEVEL_USER, 1016618);
+
+// same operation: an existing uid is overwritten
+$zk->updateUser(33, '108', 'John D.', '', Util::LEVEL_USER, 1016618);
+
+$zk->removeUser(33);   // takes the uid, not the userid</code></pre>
+<table class="blog-table">
+<thead class="blog-thead"><tr class="blog-tr"><th class="blog-th">Field</th><th class="blog-th">Limit</th></tr></thead>
+<tbody class="blog-tbody">
+<tr class="blog-tr"><td class="blog-td">uid</td><td class="blog-td">1 to 65535</td></tr>
+<tr class="blog-tr"><td class="blog-td">userid</td><td class="blog-td">Up to 9 characters</td></tr>
+<tr class="blog-tr"><td class="blog-td">name</td><td class="blog-td">Up to 24 bytes</td></tr>
+<tr class="blog-tr"><td class="blog-td">password</td><td class="blog-td">Up to 8 characters</td></tr>
+<tr class="blog-tr"><td class="blog-td">cardno</td><td class="blog-td">Up to 10 digits, and no larger than 4294967295</td></tr>
+</tbody>
+</table>
+<p class="blog-p">The method returns <code class="blog-code-inline">false</code> if a length or uid check fails. It does not reject a 10-digit card number above 4294967295, so check that yourself.</p>
+<blockquote class="blog-blockquote">Fixed in 2.1.1: card numbers whose hexadecimal form had an odd number of digits were written incorrectly (for example, 1016618 was stored as 33578). <code class="blog-code-inline">getUser()</code> also no longer adds a trailing space to <code class="blog-code-inline">cardno</code>. If your code compares the old string, update it. If you wrote cards with an earlier version, read them back and write any wrong ones again. Thanks to Chandan Shakya for the fix.</blockquote>
+<p class="blog-p"><code class="blog-code-inline">getUserCardNumber($uid)</code> returns one user's card number, or <code class="blog-code-inline">false</code> if the user is not found.</p>
+<p class="blog-p"><code class="blog-code-inline">clearUsers()</code> and <code class="blog-code-inline">clearAdmin()</code> are destructive. <code class="blog-code-inline">clearUsers()</code> sends the device's general "clear data" command, so back up your data and try it on a test device first.</p>
+
+<h3 class="blog-h3">Roles</h3>
+<p class="blog-p"><code class="blog-code-inline">setUserRole($uid, $role)</code> rewrites the user with a new role. It accepts a permissions array but does not send it to the device. <code class="blog-code-inline">getUserRole()</code> and <code class="blog-code-inline">getAvailableRoles()</code> return role descriptions defined inside the package, not permissions read from the device. Do not use them as your application's access control.</p>
+
+<h3 class="blog-h3">Groups</h3>
+<pre class="blog-pre"><code class="blog-code-block">$zk->setUserGroup(33, 5);             // group ID 0 to 255
+$zk->getUserGroup(33);
+$zk->setGroupTimezones(5, [1, 2]);    // up to 3 time zone IDs
+$zk->getGroupTimezones(5);</code></pre>
+<p class="blog-p">The group record layout has not been verified against a physical device capture.</p>
+
+<h2 class="blog-h2">6. Attendance Logs</h2>
+<table class="blog-table">
+<thead class="blog-thead"><tr class="blog-tr"><th class="blog-th">Method</th><th class="blog-th">Result</th></tr></thead>
+<tbody class="blog-tbody">
+<tr class="blog-tr"><td class="blog-td">getAttendance()</td><td class="blog-td">All records</td></tr>
+<tr class="blog-tr"><td class="blog-td">getAttendanceWithUser()</td><td class="blog-td">Records plus user details</td></tr>
+<tr class="blog-tr"><td class="blog-td">getAttendanceWithLimit(5)</td><td class="blog-td">The last 5 records in the log</td></tr>
+<tr class="blog-tr"><td class="blog-td">getAttendanceByDateRange($start, $end)</td><td class="blog-td">Records in an inclusive range</td></tr>
+<tr class="blog-tr"><td class="blog-td">getTodaysRecords()</td><td class="blog-td">Records matching today's date in PHP</td></tr>
+<tr class="blog-tr"><td class="blog-td">getSanitizedAttendance()</td><td class="blog-td">Drops records that fail sanity checks</td></tr>
+<tr class="blog-tr"><td class="blog-td">clearAttendance()</td><td class="blog-td">Deletes the log on the device</td></tr>
+</tbody>
+</table>
+<pre class="blog-pre"><code class="blog-code-block">[
+    'uid'       => 33,
+    'id'        => '108',
+    'state'     => 1,                      // verification method
+    'timestamp' => '2024-04-24 18:13:47',  // device time
+    'type'      => 1,                      // punch type
+]</code></pre>
+<ul class="blog-ul">
+<li class="blog-li"><strong class="blog-strong">state:</strong> 0 password, 1 fingerprint, 2 card. Other values show as "Unknown".</li>
+<li class="blog-li"><strong class="blog-strong">type:</strong> 0 check-in, 1 check-out, 4 overtime in, 5 overtime out. Use <code class="blog-code-inline">Util::getAttType($type)</code> for a label.</li>
+<li class="blog-li">With <code class="blog-code-inline">getAttendanceWithUser()</code>, <code class="blog-code-inline">state_name</code> is a label, <code class="blog-code-inline">type_name</code> is the number as a string, and <code class="blog-code-inline">user</code> is null if there is no match.</li>
+<li class="blog-li">Limit and date filters run in PHP after the whole log has been downloaded. They do not make the transfer faster.</li>
+<li class="blog-li">For <code class="blog-code-inline">getAttendanceByDateRange()</code>, give a full end time such as <code class="blog-code-inline">2024-01-31 23:59:59</code>. A date alone means midnight at the start of that day.</li>
+</ul>
+<p class="blog-p">Save and verify your copy before calling <code class="blog-code-inline">clearAttendance()</code>. Punches can also arrive between your read and the clear command, so disable the device during that window.</p>
+
+<h2 class="blog-h2">7. Fingerprint and Face Templates</h2>
+<pre class="blog-pre"><code class="blog-code-block">$fingers = $zk->getFingerprint(33);        // keyed by finger ID 0-9
+$zk->setFingerprint(33, $fingers);         // returns number written
+$zk->removeFingerprint(33, [0, 1]);        // returns number removed
+$zk->enrollFingerprint(33, 1, $template);
+$info = $zk->parseFingerprintTemplate($fingers[1]);
+
+$faces = $zk->getFaceData(33);             // slots 50-54
+$zk->setFaceData(33, [50 => ['template' => $faceTemplate]]);
+$zk->enrollFaceTemplate(33, $faceTemplate); // first free slot</code></pre>
+<p class="blog-p">These methods move existing templates. They do not capture a new finger or face from the sensor. Fingerprint uploads larger than 1024 bytes are sent in chunks. Face uploads are sent as a single packet, so test large face templates carefully.</p>
+<p class="blog-p">The <code class="blog-code-inline">quality_score</code> and face <code class="blog-code-inline">quality</code> values are simple estimates calculated in PHP from the data. They are not the device's biometric quality score, so do not use them to accept or reject a person.</p>
+<p class="blog-p">Biometric templates are sensitive personal data. Get consent where required, follow your local law, encrypt stored templates and limit who can access them.</p>
+
+<h2 class="blog-h2">8. LCD, Doors, Time and Real-time Events</h2>
+<h3 class="blog-h3">LCD</h3>
+<pre class="blog-pre"><code class="blog-code-block">$zk->displayCustomMessage('Welcome', 1);   // line 1-4, up to 32 bytes
+$zk->clearLCD();</code></pre>
+<p class="blog-p">If you pass a duration, the line is cleared when the PHP script shuts down, after sleeping for that time. It is not a background timer. <code class="blog-code-inline">writeLCD()</code> writes a fixed text, so use <code class="blog-code-inline">displayCustomMessage()</code> for your own message.</p>
+
+<h3 class="blog-h3">Doors</h3>
+<pre class="blog-pre"><code class="blog-code-block">$zk->openDoor(1);
+$zk->closeDoor(1);
+$zk->lockDoor(1);
+$zk->unlockDoor(1);
+
+$status = $zk->getDoorStatus(1);
+if (isset($status['error'])) {
+    // handle the failure
+}</code></pre>
+<p class="blog-p">Test door commands where a wrong result cannot lock anyone in or leave a secure area open. A software command should never replace a safe physical exit.</p>
+
+<h3 class="blog-h3">Time</h3>
+<pre class="blog-pre"><code class="blog-code-block">$zk->getTime();                      // 'Y-m-d H:i:s'
+$zk->setTime('2026-11-29 09:00:00');
+$zk->syncTimeZone('Asia/Dhaka');     // sets the current time in that zone</code></pre>
+
+<h3 class="blog-h3">Real-time events</h3>
+<pre class="blog-pre"><code class="blog-code-block">$monitor = $zk->getEventMonitor();
+
+$monitor->on('attendance', function (array $event) {
+    // handle one punch
+});
+
+$monitor->on('*', function (array $event) {
+    // handle every event
+});
+
+$monitor->start(60);   // blocks for about 60 seconds</code></pre>
+<p class="blog-p">Event names include attendance, door_open, door_close, alarm, user_enroll, user_delete, system_start and system_shutdown.</p>
+<ul class="blog-ul">
+<li class="blog-li"><strong class="blog-strong">Windows:</strong> real-time events do not work in 2.1.1. The code uses <code class="blog-code-inline">MSG_DONTWAIT</code>, which PHP on Windows does not define, so the call ends in an error. Run event monitoring on Linux.</li>
+<li class="blog-li">Always pass a timeout. With 0 the loop runs without end, and calling <code class="blog-code-inline">stop()</code> from a handler sends the stop command but does not exit the loop.</li>
+<li class="blog-li">Run monitoring in a command-line worker, not in a web request.</li>
+</ul>
+
+<h2 class="blog-h2">9. Laravel Example: Syncing Attendance</h2>
+<p class="blog-p">Keep the device address in configuration:</p>
+<pre class="blog-pre"><code class="blog-code-block">// config/services.php
+'zkteco' => [
+    'ip'   => env('ZKTECO_IP'),
+    'port' => (int) env('ZKTECO_PORT', 4370),
+],</code></pre>
+<p class="blog-p">Add a table with a unique index so that running the sync again does not create duplicates:</p>
+<pre class="blog-pre"><code class="blog-code-block">Schema::create('attendance_punches', function (Blueprint $table) {
+    $table->id();
+    $table->string('device_ip', 45);
+    $table->string('employee_code', 20);
+    $table->dateTime('punched_at');
+    $table->unsignedTinyInteger('state');
+    $table->unsignedTinyInteger('type');
+    $table->unique(['device_ip', 'employee_code', 'punched_at']);
+});</code></pre>
+<p class="blog-p">Then add an Artisan command:</p>
+<pre class="blog-pre"><code class="blog-code-block">namespace App\Console\Commands;
+
+use Illuminate\Console\Command;
+use Illuminate\Support\Facades\DB;
+use Jmrashed\Zkteco\Lib\ZKTeco;
+
+class SyncAttendance extends Command
+{
+    protected $signature = 'attendance:sync';
+    protected $description = 'Copy attendance records from the ZKTeco device';
+
+    public function handle(): int
+    {
+        $ip = config('services.zkteco.ip');
+        $zk = new ZKTeco($ip, config('services.zkteco.port'));
+
+        if (! $zk->connect()) {
+            $this->error('Cannot connect to the device');
+            return self::FAILURE;
+        }
+
+        try {
+            $zk->disableDevice();
+            $records = $zk->getSanitizedAttendance();
+        } finally {
+            $zk->enableDevice();
+            $zk->disconnect();
+        }
+
+        $rows = array_map(fn (array $r) => [
+            'device_ip'     => $ip,
+            'employee_code' => $r['id'],
+            'punched_at'    => $r['timestamp'],
+            'state'         => $r['state'],
+            'type'          => $r['type'],
+        ], $records);
+
+        foreach (array_chunk($rows, 500) as $chunk) {
+            DB::table('attendance_punches')->insertOrIgnore($chunk);
+        }
+
+        $this->info(count($rows) . ' records processed');
+        return self::SUCCESS;
+    }
+}</code></pre>
+<p class="blog-p">Schedule it without overlapping runs:</p>
+<pre class="blog-pre"><code class="blog-code-block">// routes/console.php
+Schedule::command('attendance:sync')->everyFiveMinutes()->withoutOverlapping();</code></pre>
+<p class="blog-p">Treat this as a starting point. <code class="blog-code-inline">getSanitizedAttendance()</code> removes records that look corrupted, so compare it with <code class="blog-code-inline">getAttendance()</code> on your device before relying on it, and never clear the device log based only on the filtered result.</p>
+
+<h2 class="blog-h2">10. Troubleshooting</h2>
+<table class="blog-table">
+<thead class="blog-thead"><tr class="blog-tr"><th class="blog-th">Problem</th><th class="blog-th">What to check</th></tr></thead>
+<tbody class="blog-tbody">
+<tr class="blog-tr"><td class="blog-td">Undefined function socket_create()</td><td class="blog-td">Enable the sockets extension for the PHP that runs your code</td></tr>
+<tr class="blog-tr"><td class="blog-td">connect() fails or waits a long time</td><td class="blog-td">IP, port, network route, VPN and UDP firewall rules. A successful ping does not prove UDP 4370 is open</td></tr>
+<tr class="blog-tr"><td class="blog-td">connect() is true but reads are empty</td><td class="blog-td">The device may require a Comm Key. The package has no way to send one, and connect() also returns true for an "unauthorized" reply</td></tr>
+<tr class="blog-tr"><td class="blog-td">Strange IDs or dates</td><td class="blog-td">Your model may use a different record format; see the known limitations</td></tr>
+<tr class="blog-tr"><td class="blog-td">MSG_DONTWAIT error</td><td class="blog-td">Real-time events on Windows; run them on Linux</td></tr>
+<tr class="blog-tr"><td class="blog-td">Deprecation notice from getUser()</td><td class="blog-td">On PHP 8.2 and later, the package's use of utf8_encode() is deprecated</td></tr>
+</tbody>
+</table>
+
+<h2 class="blog-h2">Security</h2>
+<ul class="blog-ul">
+<li class="blog-li">This package does not encrypt the UDP traffic. Never expose the device port to the internet; keep devices on a private network or VPN.</li>
+<li class="blog-li">If your device needs a Comm Key, changing that setting affects who can reach it. Restrict network access before you change anything.</li>
+<li class="blog-li">Protect any route in your application that can change users, clear data or open doors, and keep an audit log.</li>
+</ul>
+
+<h2 class="blog-h2">Known Limitations</h2>
+<ul class="blog-ul">
+<li class="blog-li">Some newer devices, such as the SpeedFace-V5L, can return incorrectly parsed attendance records (issues <a href="https://github.com/jmrashed/zkteco/issues/7" target="_blank" rel="noopener">#7</a> and <a href="https://github.com/jmrashed/zkteco/issues/12" target="_blank" rel="noopener">#12</a>).</li>
+<li class="blog-li">Real-time events do not work on Windows.</li>
+<li class="blog-li">There is no Comm Key authentication.</li>
+<li class="blog-li">The device log is downloaded in full before any filtering.</li>
+<li class="blog-li">The user group layout is unverified.</li>
+</ul>
+
+<h2 class="blog-h2">Links and Contributing</h2>
+<ul class="blog-ul">
+<li class="blog-li"><a href="https://github.com/jmrashed/zkteco" target="_blank" rel="noopener">GitHub repository</a></li>
+<li class="blog-li"><a href="https://packagist.org/packages/jmrashed/zkteco" target="_blank" rel="noopener">Packagist package</a></li>
+<li class="blog-li"><a href="https://github.com/jmrashed/zkteco/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Changelog</a></li>
+</ul>
+<p class="blog-p">If something behaves differently on your device, please open an issue with the model, firmware version and PHP version. Remove names, passwords and biometric data from anything you attach.</p>e:["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen pt-32 pb-20","children":["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8","children":[["$","$L1a",null,{"title":"Blog","subtitle":"Articles and insights on technology, software development, and engineering leadership"}],["$","$L1b",null,{"blogs":[{"id":"c3d4e5f6-0003-4c9d-0e1f-2a3b4c5d6e7f","product_id":2,"title":"Designing a Multi-Tenant SaaS Architecture in Laravel: Lessons from Production","slug":"multi-tenant-saas-laravel-production-lessons","excerpt":"The three multi-tenancy strategies I evaluated for a B2B job marketplace, why we chose database-per-tenant over shared schema, and the operational trade-offs we live with today.","content":"$1c","featured_image":"multi-tenant-laravel.jpg","meta_title":"Multi-Tenant SaaS Architecture in Laravel: Production Lessons","meta_description":"Why we chose database-per-tenant over shared schema for a B2B job marketplace, and the operational trade-offs we live with in production.","meta_keywords":"Laravel, multi-tenant, SaaS, architecture, PHP, database design","tags":["Laravel","SaaS","Architecture","Multi-tenancy","PHP"],"category":"System Architecture","status":"published","published_at":"2025-05-20T10:00:00Z","created_at":"2025-05-18T09:00:00Z","updated_at":"2025-05-20T10:00:00Z"},{"id":"f6a7b8c9-0006-4f2a-3b4c-5d6e7f8g9h0i","product_id":3,"title":"Shipping an AI Content Platform on Someone Else's Rate Limits","slug":"ai-content-platform-openai-rate-limits","excerpt":"Building SocialPro AI meant treating OpenAI's rate limits and cost as a first-class architecture constraint, not an afterthought — here's the queueing and caching design that made it work.","content":"$1d","featured_image":"socialpro-ai-rate-limits.jpg","meta_title":"Building an AI Content Platform Within OpenAI's Rate Limits","meta_description":"How SocialPro AI handles OpenAI rate limits and cost with a queued, cached, token-bucket-throttled generation pipeline.","meta_keywords":"OpenAI, rate limiting, AI, Node.js, Redis, NLP, content generation","tags":["AI/ML","OpenAI","Node.js","Redis","Architecture"],"category":"AI Engineering","status":"published","published_at":"2025-08-10T10:00:00Z","created_at":"2025-08-07T09:00:00Z","updated_at":"2025-08-10T10:00:00Z"},{"id":"a1b2c3d4-0004-4a7b-8c9d-0e1f2a3b4c5e","product_id":4,"title":"How I Scaled a PHP Monolith to Handle 1,000 Concurrent Users Without Rewriting It","slug":"scaling-php-monolith-1000-concurrent-users","excerpt":"A practical walkthrough of the caching, query optimization, and horizontal scaling techniques I used to 10x throughput on a legacy CodeIgniter ERP — without a full rewrite.","content":"$1e","featured_image":"scaling-php-monolith.jpg","meta_title":"Scaling a PHP Monolith to 1,000 Concurrent Users","meta_description":"How I used Redis caching, query optimization, and connection pooling to 10x throughput on a legacy PHP ERP without a full rewrite.","meta_keywords":"PHP, performance, scaling, Redis, MySQL, CodeIgniter, optimization","tags":["PHP","Performance","Scaling","Redis","MySQL"],"category":"Backend Engineering","status":"published","published_at":"2024-06-15T10:00:00Z","created_at":"2024-06-12T09:00:00Z","updated_at":"2024-06-15T10:00:00Z"},{"id":"e5f6a7b8-0005-4e1f-2a3b-4c5d6e7f8g9h","product_id":5,"title":"Building a Real-Time Facial Recognition Attendance System: The Hard Parts","slug":"facial-recognition-attendance-system-hard-parts","excerpt":"The technical challenges nobody talks about when building a production facial recognition system — anti-spoofing, low-light accuracy, and GDPR-compliant biometric storage.","content":"$1f","featured_image":"facial-recognition-hard-parts.jpg","meta_title":"Building a Production Facial Recognition Attendance System","meta_description":"The hard technical problems in building a real facial recognition attendance system: anti-spoofing, low-light accuracy, and GDPR-compliant biometric storage.","meta_keywords":"facial recognition, TensorFlow, OpenCV, GDPR, biometrics, Node.js, AI","tags":["AI/ML","TensorFlow","Node.js","GDPR","Biometrics"],"category":"AI Engineering","status":"published","published_at":"2024-02-20T10:00:00Z","created_at":"2024-02-17T09:00:00Z","updated_at":"2024-02-20T10:00:00Z"},{"id":"b8c9d0e1-0007-4b3c-4d5e-6f7g8h9i0j1k","product_id":6,"title":"Moving a Multi-Vendor Storefront to Next.js Without Pausing Vendor Onboarding","slug":"multi-vendor-storefront-nextjs-migration","excerpt":"How we migrated a 500-vendor marketplace's storefront to Next.js SSR/ISR for speed and SEO, while leaving the Laravel admin and vendor portal untouched — and without a rewrite freeze.","content":"$20","featured_image":"bangla-bazar-nextjs-migration.jpg","meta_title":"Migrating a Multi-Vendor Storefront to Next.js Without Downtime","meta_description":"How we split a growing multi-vendor marketplace into a Next.js storefront and an untouched Laravel admin/vendor portal, scaling to 500+ vendors.","meta_keywords":"Next.js, e-commerce, marketplace, MongoDB, Laravel, SSR, ISR, migration","tags":["Next.js","E-commerce","Marketplace","MongoDB","Migration"],"category":"System Architecture","status":"published","published_at":"2024-09-05T10:00:00Z","created_at":"2024-09-02T09:00:00Z","updated_at":"2024-09-05T10:00:00Z"},{"id":"b2c3d4e5-0002-4b8c-9d0e-1f2a3b4c5d6e","product_id":7,"title":"CI/CD for a 36-Person Team: What Actually Worked (and What Didn't)","slug":"cicd-36-person-team-lessons-learned","excerpt":"After rolling out CI/CD pipelines across a 36-developer team building our flagship HRM platform, here's what reduced deployment time by more than 80% — and the approach that made things worse before they got better.","content":"$21","featured_image":"cicd-team-lessons.jpg","meta_title":"CI/CD for a 36-Person Dev Team: Lessons Learned","meta_description":"What actually worked when rolling out CI/CD pipelines to a 36-developer team building a microservices HRM platform.","meta_keywords":"CI/CD, GitHub Actions, Docker, DevOps, team leadership, deployment, microservices","tags":["CI/CD","DevOps","GitHub Actions","Team Leadership","Microservices"],"category":"DevOps","status":"published","published_at":"2023-11-10T10:00:00Z","created_at":"2023-11-08T09:00:00Z","updated_at":"2023-11-10T10:00:00Z"},{"id":"c9d0e1f2-0008-4c4d-5e6f-7g8h9i0j1k2l","product_id":8,"title":"Combining ISR and Real-Time Personalization Without the Performance Tax","slug":"isr-real-time-personalization-redis","excerpt":"ISR wants your pages mostly static. Personalization wants them computed per request. Here's the split architecture I used to get both on a news feed project without paying for either compromise.","content":"$22","featured_image":"newshub-isr-personalization.jpg","meta_title":"Combining ISR and Real-Time Personalization with Redis","meta_description":"How I combined Next.js ISR with a Redis-backed personalization layer to get static-content performance and personalized ranking together.","meta_keywords":"Next.js, ISR, personalization, Redis, PostgreSQL, performance","tags":["Next.js","Redis","Performance","Architecture"],"category":"System Architecture","status":"published","published_at":"2024-12-01T10:00:00Z","created_at":"2024-11-28T09:00:00Z","updated_at":"2024-12-01T10:00:00Z"},{"id":"d0e1f2a3-0009-4d5e-6f7g-8h9i0j1k2l3m","product_id":9,"title":"Adding Live Classes and Paid Courses to an LMS Without Breaking the Grading Engine","slug":"lms-live-classes-paid-courses-grpc","excerpt":"The business wanted paid premium courses and live virtual classrooms bolted onto an LMS already serving 5,000+ students. Here's how we did it without touching the existing grading engine at all.","content":"$23","featured_image":"lms-live-classes-grpc.jpg","meta_title":"Adding Live Classes and Paid Courses to an LMS with gRPC","meta_description":"How we added Stripe/PayPal payments and gRPC-based live classrooms to an LMS serving 5,000+ students without touching the grading engine.","meta_keywords":"Laravel, gRPC, Stripe, PayPal, LMS, live streaming, architecture","tags":["Laravel","gRPC","Payments","Architecture","EdTech"],"category":"System Architecture","status":"published","published_at":"2025-01-18T10:00:00Z","created_at":"2025-01-15T09:00:00Z","updated_at":"2025-01-18T10:00:00Z"},{"id":"c3d4e5f6-0010-4c9d-0e1f-2a3b4c5d6e7f","product_id":10,"title":"Talking to Biometric Attendance Devices over UDP from PHP: Inside the jmrashed/zkteco Package","slug":"zkteco-udp-attendance-devices-php-laravel","excerpt":"How an open-source PHP package speaks a binary UDP protocol to fingerprint, face and RFID attendance devices: packet anatomy, the session handshake, chunked data transfer, an unusual time format, and the bugs real devices exposed.","content":"$24","featured_image":"zkteco-udp-protocol.jpg","meta_title":"Talking to Attendance Devices over UDP from PHP (zkteco)","meta_description":"A source-level walkthrough of the jmrashed/zkteco PHP package: UDP packet format, session handshake, chunked data transfer, time encoding and lessons from real devices.","meta_keywords":"PHP, Laravel, UDP, ZKTeco, biometric attendance, protocol, open source, sockets","tags":["PHP","Laravel","UDP","Protocols","Open Source"],"category":"Backend Engineering","status":"published","published_at":"2026-11-22T10:00:00Z","created_at":"2026-11-22T09:00:00Z","updated_at":"2026-11-22T10:00:00Z"},{"id":"c3d4e5f6-0011-4c9d-0e1f-2a3b4c5d6e7f","product_id":11,"title":"Four Languages, One SMS Sandbox: Design Decisions and Trade-offs in SMSPit","slug":"smspit-polyglot-microservices-sms-sandbox-design","excerpt":"A source-level look at SMSPit, a self-hosted SMS sandbox built from a Go gateway, Laravel auth, NestJS capture service and a Redis worker: what worked, what runs ahead of the need, and what the project admits is unfinished.","content":"$25","featured_image":"smspit-architecture.jpg","meta_title":"SMSPit: Design Decisions in a Polyglot Microservice Sandbox","meta_description":"Gateway, API keys, graceful degradation, provider emulation, a shared database and an honest list of gaps: design lessons from the SMSPit SMS sandbox source code.","meta_keywords":"microservices, Go, Laravel, NestJS, API gateway, Redis Streams, SMS testing, architecture","tags":["Microservices","Go","NestJS","Laravel","Architecture"],"category":"System Architecture","status":"published","published_at":"2026-11-24T10:00:00Z","created_at":"2026-11-24T09:00:00Z","updated_at":"2026-11-24T10:00:00Z"},{"id":"c3d4e5f6-0012-4c9d-0e1f-2a3b4c5d6e7f","product_id":12,"title":"An Order Saga in Four Languages: Choreography with RabbitMQ and MySQL","slug":"order-saga-choreography-rabbitmq-mysql-polyglot","excerpt":"A source-level walkthrough of an order pipeline built in Node.js, Python, Go and PHP: choreography over RabbitMQ, idempotent consumers, a stock transaction, one compensating refund, and the lost-event gap that idempotency does not close.","content":"$26","featured_image":"order-saga-flow.svg","meta_title":"Order Saga with RabbitMQ and MySQL in Four Languages","meta_description":"How a choreography saga works in real code: RabbitMQ queues, idempotent consumers, SELECT FOR UPDATE, compensation, and the missing transactional outbox.","meta_keywords":"saga pattern, choreography, RabbitMQ, MySQL, microservices, idempotency, transactional outbox, Node.js, Python, Go, PHP","tags":["Microservices","Saga Pattern","RabbitMQ","MySQL","Architecture"],"category":"System Architecture","status":"published","published_at":"2026-11-26T10:00:00Z","created_at":"2026-11-26T09:00:00Z","updated_at":"2026-11-26T10:00:00Z"},{"id":"6d9a9d06-82cd-4761-833c-558873c84f2d","product_id":13,"title":"jmrashed/zkteco Documentation: ZKTeco Attendance Devices in PHP and Laravel","slug":"zkteco-laravel-package-documentation","excerpt":"The complete guide to the jmrashed/zkteco package: installation, users, attendance logs, biometric templates, doors, real-time events, a Laravel sync example, troubleshooting and known limitations.","content":"$27","featured_image":"zkteco-documentation.jpg","meta_title":"ZKTeco PHP and Laravel Package Documentation","meta_description":"Documentation for jmrashed/zkteco: install, manage users, read attendance logs and sync ZKTeco devices with PHP and Laravel over UDP.","meta_keywords":"ZKTeco, Laravel, PHP, attendance device, biometric, UDP, documentation","tags":["PHP","Laravel","ZKTeco","Documentation","Open Source"],"category":"Backend Engineering","status":"published","published_at":"2026-11-29T10:00:00Z","created_at":"2026-11-29T09:00:00Z","updated_at":"2026-11-29T10:00:00Z"}]}]]}]}],null,"$L28"]}]
+f:["$","$1","h",{"children":[null,[["$","$L29",null,{"children":"$L2a"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L2b",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2c",null,{"fallback":null,"children":"$L2d"}]}]}]]}]
+2e:I[4431,[],"OutletBoundary"]
+30:I[5278,[],"AsyncMetadataOutlet"]
 12:["$","$L9","LeetCode",{"href":"https://leetcode.com/u/jmrashed/","target":"_blank","rel":"noopener noreferrer","aria-label":"LeetCode","title":"Problem solving and competitive programming profile.","className":"w-10 h-10 inline-flex items-center justify-center rounded-xl text-xs font-bold text-gray-500 hover:text-gray-900 dark:hover:text-white transition-all duration-200 hover:-translate-y-1 bg-black/[0.04] dark:bg-white/[0.04] border border-black/[0.07] dark:border-white/[0.07]","children":"LC"}]
 13:["$","$L9","HackerRank",{"href":"https://www.hackerrank.com/profile/jmrashed","target":"_blank","rel":"noopener noreferrer","aria-label":"HackerRank","title":"Practice coding challenges and assessments.","className":"w-10 h-10 inline-flex items-center justify-center rounded-xl text-xs font-bold text-gray-500 hover:text-gray-900 dark:hover:text-white transition-all duration-200 hover:-translate-y-1 bg-black/[0.04] dark:bg-white/[0.04] border border-black/[0.07] dark:border-white/[0.07]","children":"HR"}]
 14:["$","$L9","Medium",{"href":"https://medium.com/@jmrashed","target":"_blank","rel":"noopener noreferrer","aria-label":"Medium","title":"Articles and insights I write about tech and software.","className":"w-10 h-10 inline-flex items-center justify-center rounded-xl text-xs font-bold text-gray-500 hover:text-gray-900 dark:hover:text-white transition-all duration-200 hover:-translate-y-1 bg-black/[0.04] dark:bg-white/[0.04] border border-black/[0.07] dark:border-white/[0.07]","children":"M"}]
@@ -1655,9 +1967,9 @@ f:["$","$1","h",{"children":[null,[["$","$L28",null,{"children":"$L29"}],["$","m
 17:["$","$L9","Dribbble",{"href":"https://dribbble.com/jmrashed","target":"_blank","rel":"noopener noreferrer","aria-label":"Dribbble","title":"Creative design shots and UI work.","className":"w-10 h-10 inline-flex items-center justify-center rounded-xl text-xs font-bold text-gray-500 hover:text-gray-900 dark:hover:text-white transition-all duration-200 hover:-translate-y-1 bg-black/[0.04] dark:bg-white/[0.04] border border-black/[0.07] dark:border-white/[0.07]","children":"Dr"}]
 18:["$","div",null,{"className":"w-full h-px mb-6 bg-gradient-to-r from-transparent via-black/[0.06] dark:via-white/[0.06] to-transparent"}]
 19:["$","p",null,{"className":"text-gray-400 dark:text-gray-600 text-xs","children":["© ",2026," Md Rasheduzzaman. All rights reserved. · Built with Next.js & ❤️"]}]
-27:["$","$L2d",null,{"children":["$L2e",["$","$L2f",null,{"promise":"$@30"}]]}]
-29:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#f8faff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#080f1e"}]]
-2e:null
-31:I[622,[],"IconMark"]
-30:{"metadata":[["$","title","0",{"children":"Blog | Md Rasheduzzaman"}],["$","meta","1",{"name":"description","content":"Articles and insights on technology, software development, and engineering leadership by Md Rasheduzzaman."}],["$","meta","2",{"name":"author","content":"Md Rasheduzzaman"}],["$","meta","3",{"name":"keywords","content":"Md Rasheduzzaman,Rashed Zaman,tech lead,engineering lead,software architect,full-stack developer,SaaS,AI products,team leadership,system design,PHP,Laravel,Node.js,React,cloud infrastructure,web development,Dhaka,Bangladesh"}],["$","meta","4",{"name":"creator","content":"Md Rasheduzzaman"}],["$","meta","5",{"name":"robots","content":"index, follow"}],["$","link","6",{"rel":"canonical","href":"https://jmrashed.github.io/"}],["$","meta","7",{"property":"og:title","content":"Md Rasheduzzaman — Tech Lead | SaaS & AI Products"}],["$","meta","8",{"property":"og:description","content":"Tech Lead with 10+ years building SaaS and AI products and leading engineering teams. Node.js, React, Laravel, system architecture and team leadership."}],["$","meta","9",{"property":"og:url","content":"https://jmrashed.github.io/"}],["$","meta","10",{"property":"og:site_name","content":"Md Rasheduzzaman"}],["$","meta","11",{"property":"og:image:alt","content":"Md Rasheduzzaman — Tech Lead | SaaS & AI Products"}],["$","meta","12",{"property":"og:image:type","content":"image/png"}],["$","meta","13",{"property":"og:image","content":"https://jmrashed.github.io/opengraph-image?3b7f6b3065afb8bf"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:type","content":"website"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:creator","content":"@jmrashed"}],["$","meta","19",{"name":"twitter:title","content":"Md Rasheduzzaman — Tech Lead | SaaS & AI Products"}],["$","meta","20",{"name":"twitter:description","content":"Tech Lead with 10+ years building SaaS and AI products and leading engineering teams. Node.js, React, Laravel, system architecture and team leadership."}],["$","meta","21",{"name":"twitter:image:alt","content":"Md Rasheduzzaman — Tech Lead | SaaS & AI Products"}],["$","meta","22",{"name":"twitter:image:type","content":"image/png"}],["$","meta","23",{"name":"twitter:image","content":"https://jmrashed.github.io/opengraph-image?3b7f6b3065afb8bf"}],["$","meta","24",{"name":"twitter:image:width","content":"1200"}],["$","meta","25",{"name":"twitter:image:height","content":"630"}],["$","link","26",{"rel":"icon","href":"/favicon.ico","sizes":"any"}],["$","link","27",{"rel":"icon","href":"/favicon-16x16.png","sizes":"16x16","type":"image/png"}],["$","link","28",{"rel":"icon","href":"/favicon-32x32.png","sizes":"32x32","type":"image/png"}],["$","link","29",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180","type":"image/png"}],["$","link","30",{"rel":"manifest","href":"/site.webmanifest"}],["$","$L31","31",{}]],"error":null,"digest":"$undefined"}
-2c:"$30:metadata"
+28:["$","$L2e",null,{"children":["$L2f",["$","$L30",null,{"promise":"$@31"}]]}]
+2a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#f8faff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#080f1e"}]]
+2f:null
+32:I[622,[],"IconMark"]
+31:{"metadata":[["$","title","0",{"children":"Blog | Md Rasheduzzaman"}],["$","meta","1",{"name":"description","content":"Articles and insights on technology, software development, and engineering leadership by Md Rasheduzzaman."}],["$","meta","2",{"name":"author","content":"Md Rasheduzzaman"}],["$","meta","3",{"name":"keywords","content":"Md Rasheduzzaman,Rashed Zaman,tech lead,engineering lead,software architect,full-stack developer,SaaS,AI products,team leadership,system design,PHP,Laravel,Node.js,React,cloud infrastructure,web development,Dhaka,Bangladesh"}],["$","meta","4",{"name":"creator","content":"Md Rasheduzzaman"}],["$","meta","5",{"name":"robots","content":"index, follow"}],["$","link","6",{"rel":"canonical","href":"https://jmrashed.github.io/"}],["$","meta","7",{"property":"og:title","content":"Md Rasheduzzaman — Tech Lead | SaaS & AI Products"}],["$","meta","8",{"property":"og:description","content":"Tech Lead with 10+ years building SaaS and AI products and leading engineering teams. Node.js, React, Laravel, system architecture and team leadership."}],["$","meta","9",{"property":"og:url","content":"https://jmrashed.github.io/"}],["$","meta","10",{"property":"og:site_name","content":"Md Rasheduzzaman"}],["$","meta","11",{"property":"og:image:alt","content":"Md Rasheduzzaman — Tech Lead | SaaS & AI Products"}],["$","meta","12",{"property":"og:image:type","content":"image/png"}],["$","meta","13",{"property":"og:image","content":"https://jmrashed.github.io/opengraph-image?3b7f6b3065afb8bf"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:type","content":"website"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:creator","content":"@jmrashed"}],["$","meta","19",{"name":"twitter:title","content":"Md Rasheduzzaman — Tech Lead | SaaS & AI Products"}],["$","meta","20",{"name":"twitter:description","content":"Tech Lead with 10+ years building SaaS and AI products and leading engineering teams. Node.js, React, Laravel, system architecture and team leadership."}],["$","meta","21",{"name":"twitter:image:alt","content":"Md Rasheduzzaman — Tech Lead | SaaS & AI Products"}],["$","meta","22",{"name":"twitter:image:type","content":"image/png"}],["$","meta","23",{"name":"twitter:image","content":"https://jmrashed.github.io/opengraph-image?3b7f6b3065afb8bf"}],["$","meta","24",{"name":"twitter:image:width","content":"1200"}],["$","meta","25",{"name":"twitter:image:height","content":"630"}],["$","link","26",{"rel":"icon","href":"/favicon.ico","sizes":"any"}],["$","link","27",{"rel":"icon","href":"/favicon-16x16.png","sizes":"16x16","type":"image/png"}],["$","link","28",{"rel":"icon","href":"/favicon-32x32.png","sizes":"32x32","type":"image/png"}],["$","link","29",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180","type":"image/png"}],["$","link","30",{"rel":"manifest","href":"/site.webmanifest"}],["$","$L32","31",{}]],"error":null,"digest":"$undefined"}
+2d:"$31:metadata"
