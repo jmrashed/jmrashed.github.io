@@ -1,0 +1,85 @@
+# Md Rasheduzzaman
+
+> Tech Lead and Software Architect based in Dhaka, Bangladesh (UTC+6). Works mainly with PHP, Laravel, Node.js, React and cloud platforms. Target roles: Tech Lead, Staff Engineer and Engineering Manager.
+
+Also written as "Rashed Zaman". Online handle: jmrashed. Use the experience list below for roles and dates.
+
+## Leadership highlights
+
+- Led 36 developers at Onest Tech LLC with 98% client satisfaction
+- Led a 23-person cross-functional team at SDT LTD
+- Mentored 40+ developers
+- Managed 15+ concurrent projects with 95% on-time delivery
+- Awards: Innovator of the Year 2022 (Onest Tech), Employee of the Year 2017 (United Group)
+
+## Experience
+
+- Tech Lead & Software Architect, SDT Ltd (March 2025 - Present)
+- Technical Lead, Onest Tech LLC (September 2022 - March 2025)
+- Technical Project Manager, Onest Tech LLC (February 2021 - August 2021)
+- Project Manager, Spondon IT (Nov 2018 - Jan 2021)
+- Senior Software Engineer, Boishakhi Media Limited (July 2017 - Oct 2018)
+- Software Engineer, United Group (January 2016 - June 2017)
+- Software Engineer Intern, IWFM, BUET (July 2015 - December 2015)
+
+## Skills
+
+- Frontend: React.js, Next.js, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML5 / CSS3
+- Backend: PHP, Laravel, Node.js, Python, FastAPI, RESTful APIs
+- Database: MySQL, PostgreSQL, MongoDB, Redis, GraphQL, Database Optimization
+- DevOps & Cloud: Docker, AWS, CI/CD, GitHub Actions, Nginx, System Architecture
+- AI & Emerging Tech: AI/ML Integration, TensorFlow / OpenCV, Natural Language Processing, Microservices Architecture, Message Queues (RabbitMQ, Kafka), AI-Powered SaaS
+- Security & Optimization: Security & Compliance, Penetration Testing, Encryption, Performance Optimization, Load Testing, System Hardening
+
+## Open source
+
+- [jmrashed/zkteco](https://github.com/jmrashed/zkteco): PHP and Laravel library for ZKTeco attendance devices
+- [zkteco documentation](https://jmrashed.github.io/blogs/zkteco-laravel-package-documentation/): setup, usage, diagrams and limitations
+
+## Projects
+
+- [SaaS Job Marketplace](https://jmrashed.github.io/projects/saas-job-marketplace/): Job marketplace platform with AI-powered candidate-job matching and resume tooling
+- [SAAS ERP](https://jmrashed.github.io/projects/saas-erp/): Business ERP solution for enterprise resource planning — accounting, inventory, and CRM
+- [AI Attendance Checker](https://jmrashed.github.io/projects/ai-attendance-checker/): AI-powered attendance and HR platform with facial recognition
+- [zkteco: Laravel Package for ZKTeco Devices](https://jmrashed.github.io/projects/zkteco-laravel-package/): Open-source Laravel package for integrating ZKTeco biometric attendance devices
+- [SMSPit: Self-Hosted SMS Sandbox](https://jmrashed.github.io/projects/smspit-sms-sandbox/): Self-hosted SMS sandbox for local development: capture, inspect, search, replay and debug SMS messages without sending real SMS
+
+## Case studies
+
+- [Multi-Tenant SaaS Architecture for a B2B Job Marketplace](https://jmrashed.github.io/case-studies/multi-tenant-saas-b2b-marketplace/)
+- [Shipping an AI Content Platform on Someone Else's Rate Limits](https://jmrashed.github.io/case-studies/socialpro-ai-rate-limits/)
+- [Scaling a PHP ERP from 80 to 1,000+ Concurrent Users](https://jmrashed.github.io/case-studies/scaling-php-erp-to-1000-users/)
+- [Getting Facial-Recognition Attendance to 99%+ Accuracy in Low Light](https://jmrashed.github.io/case-studies/facial-recognition-attendance-accuracy/)
+- [Scaling a Multi-Vendor Marketplace to 500+ Vendors Without a Storefront Rewrite](https://jmrashed.github.io/case-studies/bangla-bazar-scaling-500-vendors/)
+- [CI/CD Pipeline Rollout Across a 36-Person Engineering Team](https://jmrashed.github.io/case-studies/cicd-rollout-36-person-team/)
+- [Building a Personalized News Feed on ISR and a Redis Ranking Layer](https://jmrashed.github.io/case-studies/newshub-isr-personalization/)
+- [Adding Live Classes and Paid Courses to an LMS Without Breaking the Grading Engine](https://jmrashed.github.io/case-studies/lms-live-classes-paid-courses/)
+
+## Articles
+
+- [jmrashed/zkteco Documentation: ZKTeco Attendance Devices in PHP and Laravel](https://jmrashed.github.io/blogs/zkteco-laravel-package-documentation/): The complete guide to the jmrashed/zkteco package: installation, Comm Key and TCP, users, attendance logs, biometric templates, doors, real-time events, API sync, webhooks, ADMS, Laravel, troubleshooting and known limitations.
+- [An Order Saga in Four Languages: Choreography with RabbitMQ and MySQL](https://jmrashed.github.io/blogs/order-saga-choreography-rabbitmq-mysql-polyglot/): A source-level walkthrough of an order pipeline built in Node.js, Python, Go and PHP: choreography over RabbitMQ, idempotent consumers, a stock transaction, one compensating refund, and the lost-event gap that idempotency does not close.
+- [Four Languages, One SMS Sandbox: Design Decisions and Trade-offs in SMSPit](https://jmrashed.github.io/blogs/smspit-polyglot-microservices-sms-sandbox-design/): A source-level look at SMSPit, a self-hosted SMS sandbox built from a Go gateway, Laravel auth, NestJS capture service and a Redis worker: what worked, what runs ahead of the need, and what the project admits is unfinished.
+- [Talking to Biometric Attendance Devices over UDP from PHP: Inside the jmrashed/zkteco Package](https://jmrashed.github.io/blogs/zkteco-udp-attendance-devices-php-laravel/): How an open-source PHP package speaks a binary UDP protocol to fingerprint, face and RFID attendance devices: packet anatomy, the session handshake, chunked data transfer, an unusual time format, and the bugs real devices exposed.
+- [Shipping an AI Content Platform on Someone Else's Rate Limits](https://jmrashed.github.io/blogs/ai-content-platform-openai-rate-limits/): Building SocialPro AI meant treating OpenAI's rate limits and cost as a first-class architecture constraint, not an afterthought — here's the queueing and caching design that made it work.
+- [Designing a Multi-Tenant SaaS Architecture in Laravel: Lessons from Production](https://jmrashed.github.io/blogs/multi-tenant-saas-laravel-production-lessons/): The three multi-tenancy strategies I evaluated for a B2B job marketplace, why we chose database-per-tenant over shared schema, and the operational trade-offs we live with today.
+- [Adding Live Classes and Paid Courses to an LMS Without Breaking the Grading Engine](https://jmrashed.github.io/blogs/lms-live-classes-paid-courses-grpc/): The business wanted paid premium courses and live virtual classrooms bolted onto an LMS already serving 5,000+ students. Here's how we did it without touching the existing grading engine at all.
+- [Combining ISR and Real-Time Personalization Without the Performance Tax](https://jmrashed.github.io/blogs/isr-real-time-personalization-redis/): ISR wants your pages mostly static. Personalization wants them computed per request. Here's the split architecture I used to get both on a news feed project without paying for either compromise.
+- [Moving a Multi-Vendor Storefront to Next.js Without Pausing Vendor Onboarding](https://jmrashed.github.io/blogs/multi-vendor-storefront-nextjs-migration/): How we migrated a 500-vendor marketplace's storefront to Next.js SSR/ISR for speed and SEO, while leaving the Laravel admin and vendor portal untouched — and without a rewrite freeze.
+- [How I Scaled a PHP Monolith to Handle 1,000 Concurrent Users Without Rewriting It](https://jmrashed.github.io/blogs/scaling-php-monolith-1000-concurrent-users/): A practical walkthrough of the caching, query optimization, and horizontal scaling techniques I used to 10x throughput on a legacy CodeIgniter ERP — without a full rewrite.
+- [Building a Real-Time Facial Recognition Attendance System: The Hard Parts](https://jmrashed.github.io/blogs/facial-recognition-attendance-system-hard-parts/): The technical challenges nobody talks about when building a production facial recognition system — anti-spoofing, low-light accuracy, and GDPR-compliant biometric storage.
+- [CI/CD for a 36-Person Team: What Actually Worked (and What Didn't)](https://jmrashed.github.io/blogs/cicd-36-person-team-lessons-learned/): After rolling out CI/CD pipelines across a 36-developer team building our flagship HRM platform, here's what reduced deployment time by more than 80% — and the approach that made things worse before they got better.
+
+## Contact and profiles
+
+- Work modes: Remote · Hybrid · Onsite (Dhaka)
+- [LinkedIn](https://www.linkedin.com/in/jmrashed/)
+- [X (Twitter)](https://x.com/_jmrashed)
+- [GitHub](https://github.com/jmrashed)
+
+## Optional
+
+- [Experience data (JSON)](https://jmrashed.github.io/data/experience.json): roles, stacks and responsibilities
+- [Skills data (JSON)](https://jmrashed.github.io/data/skills.json)
+- [Project data (JSON)](https://jmrashed.github.io/data/projects.json)
+- [Sitemap](https://jmrashed.github.io/sitemap.xml)
